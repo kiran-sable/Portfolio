@@ -1,0 +1,138 @@
+.skills {
+  padding: 120px 8%;
+  background: #050816;
+}
+
+.skills-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.section-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 30px;
+  background: rgba(124, 58, 237, 0.12);
+  border: 1px solid rgba(124, 58, 237, 0.25);
+  color: #a78bfa;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.skills h2 {
+  margin: 20px 0 15px;
+  font-size: 48px;
+  color: #ffffff;
+}
+
+.skills-text {
+  max-width: 600px;
+  margin: auto;
+  color: #94a3b8;
+  line-height: 1.8;
+  margin-bottom: 60px;
+}
+
+/* Grid */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 22px;
+  justify-items: center;
+}
+
+/* Card */
+
+.skill-card {
+  width: 90px;
+  height: 90px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  transition: all 0.3s ease;
+
+  cursor: pointer;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px) scale(1.05);
+
+  border-color: #7c3aed;
+
+  background: rgba(124, 58, 237, 0.12);
+
+  box-shadow: 0 15px 35px rgba(124, 58, 237, 0.25);
+}
+
+.skill-icon {
+  font-size: 38px;
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover .skill-icon {
+  transform: scale(1.2);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .skills {
+    padding: 90px 20px;
+  }
+
+  .skills h2 {
+    font-size: 36px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+
+  .skill-card {
+    width: 80px;
+    height: 80px;
+  }
+
+  .skill-icon {
+    font-size: 32px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .skill-card {
+    width: 75px;
+    height: 75px;
+  }
+
+  .skill-icon {
+    font-size: 28px;
+  }
+
+  .skills h2 {
+    font-size: 30px;
+  }
+
+  .skills-text {
+    font-size: 15px;
+  }
+}
